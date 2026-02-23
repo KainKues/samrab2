@@ -1,0 +1,26 @@
+.ex{
+    position: absolute;
+    left: 300px;
+    top: 0;
+    padding: 100px 0 0 50px;
+    width: max-content;
+}
+
+.ex__desc{
+    max-width: 420px;
+    text-align: start;
+}
+
+
+.new-ex{
+    display: none;
+}
+
+#new-ex__description{
+    height: 200px;
+    padding: 10px;
+    border: none;
+    font-family: "Merriweather";
+    font-size: 18px;
+}
+

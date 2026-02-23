@@ -1,0 +1,12 @@
+
+.students{
+    position: absolute;
+    left: 300px;
+    padding: 100px 0 0 50px;
+    width: max-content;
+}
+
+.new-student{
+    display: none;
+}
+

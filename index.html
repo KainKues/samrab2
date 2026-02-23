@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles/index.css">
+    <link rel="stylesheet" href="./styles/students.css">
+    <link rel="stylesheet" href="./styles/ex.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="sidebar">
+        <span href="" class="sidebar__link" onclick="toggleVisible(studentsPage)">Ученики</span>
+        <span href="" class="sidebar__link" onclick="toggleVisible(exPage)">Задания</span>
+    </section>
+    <div class="students vis">
+        <div class="students__add-button add-button" onclick="openBlank(newStudent)">
+            <img src="./icons8-плюс-64.png" alt="">
+        </div>
+        <table class="students__list">
+            <tr>
+                <td class="students__name legend">Имя</td>
+                <td class='students__course legend'>Курс</td>
+                <td class="students__group legend">Группа</td>
+                <td class="students__tel legend">Телефон</td>
+                <td class="students__email legend">Почта</td>
+            </tr>
+            
+        </table>
+    </div>
+    <div class="ex vis" >
+        <div class="ex__add-button add-button" onclick="openBlank(newEx)">
+            <img src="./icons8-плюс-64.png" alt="">
+        </div>
+        <table class="ex-list">
+            <tr>
+                <td class="legend ex__title">Наименование</td>
+                <td class="legend ex__date">Дата создания</td>
+                <td class="legend ex__desc">Описание</td>
+            </tr>
+        </table>
+    </div>
+    <form class="new-student blank">
+        <div class="new-student__close blank__close" >
+            <img src="./free-icon-delete-32178.png" alt="" onclick="closeBlank(newStudent)">
+        </div>
+        <span class="new-student__title blank__title">Добавить студента</span>
+        <input type="name" id="new-student__name"  required placeholder="Фамилия">
+        <input type="neme" id="new-student__sername"  required placeholder="Имя">
+        <input type="name" id="new-student__patr"  required placeholder="Отчество">
+        <input type="text" id="new-student__course" required placeholder="Курс">
+        <input type="text" id="new-student__group" required placeholder="Группа">
+        <input type="tel" id="new-student__tel" required placeholder="Телефон">
+        <input type="email" id="new-student__email" required placeholder="Почта">
+        <button class="new-student__button blank__button" type="submit">Добавить</button>
+    </form>
+    <form class="new-ex blank">
+        <div class="new-ex__close blank__close" >
+            <img src="./free-icon-delete-32178.png" alt="" onclick="closeBlank(newEx)">
+        </div>
+        <span class="new-student__title blank__title">Добавить задание</span>
+        <input type="text" required id="new-ex__title" placeholder="Наименование">
+        <input type="date" required id="new-ex__date" placeholder="Дата">
+        <textarea required id="new-ex__description" placeholder="Описание"></textarea>
+        <button class="new-ex__button blank__button" type="submit">Добавить</button>
+    </form>
+    
+    <script src="./js/students.js"></script>
+    <script src="./js/ex.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>
